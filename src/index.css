@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #3b2f28;
+  --font-sans: "Afacad", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Marcellus", ui-serif, Georgia, serif;
+  --font-script: "Herr Von Muellerhoff", cursive;
+  --font-figtree: "Figtree", ui-sans-serif, sans-serif;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: #3b2f28;
+  color: #ffffff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
